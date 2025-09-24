@@ -1,0 +1,19 @@
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.bg-demo {
+  padding: 20px;
+  height: 400px;
+  background: #3e38a1;
+  background: linear-gradient(
+    90deg,
+    rgba(62, 56, 161, 1) 0%,
+    rgba(114, 105, 248, 1) 50%
+  );
+  border: 5px solid blue;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+  color: white;
+  text-shadow: 2px 2px 5px gray;
+}
